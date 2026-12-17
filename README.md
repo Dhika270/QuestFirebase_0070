@@ -13,3 +13,7 @@ Screenshot setelah post data siswa
 Screenshot Halaman Detail
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f2fa6add-aa12-4287-9215-bd2f82ddf2fc" />
 
+Screenshot Sebelum Edit Data
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 192045" src="https://github.com/user-attachments/assets/5fb722e1-2dad-4f01-839e-cbc4d852bb09" />
+
+
