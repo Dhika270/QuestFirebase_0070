@@ -16,4 +16,8 @@ Screenshot Halaman Detail
 Screenshot Sebelum Edit Data
 <img width="1920" height="1080" alt="Screenshot 2026-12-17 192045" src="https://github.com/user-attachments/assets/5fb722e1-2dad-4f01-839e-cbc4d852bb09" />
 
+Screenshot Setelah Edit data
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 192052" src="https://github.com/user-attachments/assets/2da051f3-5298-4326-ab6e-bb5cc85e43ac" />
 
+Screenshot Sebelum hapus data
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 192108" src="https://github.com/user-attachments/assets/bbed4385-e1f9-4779-b6e6-b59b4d231762" />
