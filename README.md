@@ -9,3 +9,7 @@ Screenshot sebelum tambah siswa
 
 Screenshot setelah post data siswa
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5147b33d-df06-4a54-b70e-41213ee55bf3" />
+
+Screenshot Halaman Detail
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f2fa6add-aa12-4287-9215-bd2f82ddf2fc" />
+
