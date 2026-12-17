@@ -6,3 +6,6 @@ Screenshot halaman tambah siswa
 
 Screenshot sebelum tambah siswa
 <img width="1920" height="1080" alt="Screenshot 2026-12-17 191806" src="https://github.com/user-attachments/assets/f77ec357-c330-4a1e-afe5-df65ee24c83e" />
+
+Screenshot setelah post data siswa
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5147b33d-df06-4a54-b70e-41213ee55bf3" />
