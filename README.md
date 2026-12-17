@@ -21,3 +21,9 @@ Screenshot Setelah Edit data
 
 Screenshot Sebelum hapus data
 <img width="1920" height="1080" alt="Screenshot 2026-12-17 192108" src="https://github.com/user-attachments/assets/bbed4385-e1f9-4779-b6e6-b59b4d231762" />
+
+Screenshot warning dialog box
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 192115" src="https://github.com/user-attachments/assets/5e500ceb-2b09-4dbf-b03d-9eeff79fe70a" />
+
+Screenshot setelah hapus data
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 192122" src="https://github.com/user-attachments/assets/2c044d02-0f18-4c62-9056-f69b1a4ef238" />
