@@ -3,3 +3,6 @@ Screenshot halaman home (maaf banyak itu tadi kepencet submit berkali kali)
 
 Screenshot halaman tambah siswa
 <img width="1920" height="1080" alt="Screenshot 2026-12-17 191750" src="https://github.com/user-attachments/assets/97a95f45-d606-413a-bfff-c9fbebf0ffd0" />
+
+Screenshot sebelum tambah siswa
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 191806" src="https://github.com/user-attachments/assets/f77ec357-c330-4a1e-afe5-df65ee24c83e" />
